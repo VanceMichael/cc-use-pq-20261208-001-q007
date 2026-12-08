@@ -1,0 +1,6 @@
+[
+  {"id":"rehearsal-planner","role":"planner","sites":[],"token":"example-planning-token-local"},
+  {"id":"rehearsal-site","role":"site","sites":["campus"],"token":"example-site-operator-local"},
+  {"id":"rehearsal-meter","role":"meter","sites":["campus"],"token":"example-meter-reader-local"},
+  {"id":"rehearsal-finance","role":"finance","sites":[],"token":"example-finance-token-local"}
+]
